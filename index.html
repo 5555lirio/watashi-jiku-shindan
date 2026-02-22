@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>わたし軸タイプ診断</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div id="intro-screen" class="screen active">
+            <div class="card">
+                <h1 class="main-title">わたし軸タイプ診断</h1>
+                <p class="subtitle">〜あなたの自分軸と他人軸のバランスがわかる〜</p>
+                
+                <div class="intro-text">
+                    <p>これから10問の質問にお答えいただきます。</p>
+                    <p>この診断では、</p>
+                    <ul class="intro-list">
+                        <li>あなたがどれくらい自分の気持ちを大切にしているか</li>
+                        <li>どれくらい人との関係を大事にしているか</li>
+                        <li>今のあなたのバランス</li>
+                        <li>そして、その軸を活かせる働き方のヒント</li>
+                    </ul>
+                    <p>が見えてきます。</p>
+                    <p class="note">正解も不正解もありません。<br>難しく考えず、今の気持ちにいちばん近い数字を選んでください。</p>
+                </div>
+                
+                <button id="start-btn" class="primary-btn">診断をはじめる</button>
+            </div>
+        </div>
+
+        <div id="question-screen" class="screen">
+            <div class="card">
+                <div class="progress-container">
+                    <div class="progress-bar">
+                        <div id="progress" class="progress-fill"></div>
+                    </div>
+                    <span id="progress-text" class="progress-text">1 / 10</span>
+                </div>
+                
+                <div id="question-container">
+                    <h2 id="question-number" class="question-number">Q.1</h2>
+                    <p id="question-text" class="question-text"></p>
+                    
+                    <div class="answer-options">
+                        <button class="answer-btn" data-value="1">
+                            <span class="answer-number">1</span>
+                            <span class="answer-label">まったく当てはまらない</span>
+                        </button>
+                        <button class="answer-btn" data-value="2">
+                            <span class="answer-number">2</span>
+                            <span class="answer-label">あまり当てはまらない</span>
+                        </button>
+                        <button class="answer-btn" data-value="3">
+                            <span class="answer-number">3</span>
+                            <span class="answer-label">どちらともいえない</span>
+                        </button>
+                        <button class="answer-btn" data-value="4">
+                            <span class="answer-number">4</span>
+                            <span class="answer-label">やや当てはまる</span>
+                        </button>
+                        <button class="answer-btn" data-value="5">
+                            <span class="answer-number">5</span>
+                            <span class="answer-label">とても当てはまる</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="message-screen" class="screen">
+            <div class="card message-card">
+                <p id="message-text" class="message-text"></p>
+                <button id="continue-btn" class="primary-btn">続ける</button>
+            </div>
+        </div>
+
+        <div id="result-screen" class="screen">
+            <div class="card result-card">
+                <div id="result-content"></div>
+                <button id="restart-btn" class="secondary-btn">もう一度診断する</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
